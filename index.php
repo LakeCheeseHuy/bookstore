@@ -18,6 +18,7 @@ $books = array(
         <?php foreach ($books as $book): ?>
             <li><?php echo htmlspecialchars($book); ?></li>
         <?php endforeach; ?>
+        <h2>Ca 4</h2>
     </ul>
 </body>
 </html>
