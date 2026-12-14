@@ -15,10 +15,11 @@ $books = array(
     <h1>BOOKSTORE</h1>
     <h2>Danh sach sach</h2>
     <ul>
-        <?php foreach ($books as $book): ?>
-            <li><?php echo htmlspecialchars($book); ?></li>
-        <?php endforeach; ?>
-        <h2>Ca 4</h2>
-    </ul>
+    <?php foreach ($books as $book): ?>
+        <li><?php echo htmlspecialchars($book); ?></li>
+    <?php endforeach; ?>
+</ul>
+
+<h2>Ca 4</h2>
 </body>
 </html>
